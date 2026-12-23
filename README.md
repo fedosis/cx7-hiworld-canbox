@@ -27,6 +27,8 @@ See the [flashing guide](docs/FLASHING.md) for the application-only SWD update a
 
 ## Credits and license
 
+**Hermes Agent** led the firmware implementation for the CX-7 / HiWorld adaptation. **Fedosis** directed the project, set up the bench, and tested the hardware.
+
 Based on [razziedazzel's Raise RZ-MZD05 firmware for Mazda 6 GH](https://github.com/razziedazzel/mazda6-canbox-firmware), upstream revision `17233a1e073b1f7e9e05caedfaeb0fd2ec31d441`. Thanks to **razziedazzel** for the original firmware, N32G432 board support, bootloader and Mazda protocol groundwork.
 
 The project code retains the upstream [MIT license](LICENSE). The bundled Nations SDK files retain [their own license](vendor/nations/LICENSE.txt).
