@@ -21,6 +21,10 @@ make TOOLCHAIN=arm-none-eabi-
 
 The build outputs `build/canbox.bin` (application), `build/boot.bin` (bootloader), and `build/canbox-full.bin` (combined image). The application expects the compatible custom bootloader and is linked at `0x08002000`. The test build on the bench updated the application and its boot record only.
 
+## Flashing
+
+See the [flashing guide](docs/FLASHING.md) for the application-only SWD update and post-flash checks.
+
 ## Credits and license
 
 Based on [razziedazzel's Raise RZ-MZD05 firmware for Mazda 6 GH](https://github.com/razziedazzel/mazda6-canbox-firmware), upstream revision `17233a1e073b1f7e9e05caedfaeb0fd2ec31d441`. Thanks to **razziedazzel** for the original firmware, N32G432 board support, bootloader and Mazda protocol groundwork.
